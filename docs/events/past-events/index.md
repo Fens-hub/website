@@ -10,9 +10,10 @@ These are archived so we can reflect and keep the conversation going!
 
 
 ## [Conversation: Building Spaced Repetition into e-learning platforms](https://www.youtube.com/watch?v=7xdCHaJdA4U)
+October 2nd, 2026
 
 Trey Hunner, Sheena O'Connell, and Keith Murray discuss Spaced Repetition and interesting ways it can be applied in E-Learning platforms.
-
+ 
 Building off of a recent project focused on developing a Learning Management System Sheena had made, 
 Trey's recent implementation of Free Spaced Repetition,
 and the [Reading Club's](../reading-club/index.md) recent review of "Retrieval Practice" in the [Big Book of Computing Pedagogy](../../resources/big-book-of-computing-pedagogy.md)
