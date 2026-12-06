@@ -4,10 +4,10 @@ icon: lucide/calendar-days
 
 # Calendar
 
-All upcoming Guild events in one place. Times are shown in South African time (SAST, UTC+2).
+All upcoming Guild events in one place. 
 
 <iframe
-  src="https://calendar.google.com/calendar/embed?src=026e1e97cf6bc8ba3e58a6d8230f31c492a30ee7e9827df3a2696a7c8b92c654%40group.calendar.google.com&ctz=Africa%2FJohannesburg"
+  src="https://calendar.google.com/calendar/embed?src=026e1e97cf6bc8ba3e58a6d8230f31c492a30ee7e9827df3a2696a7c8b92c654%40group.calendar.google.com"
   title="Guild of Educators events calendar"
   style="border: 0; width: 100%; height: 600px;"
   frameborder="0"
